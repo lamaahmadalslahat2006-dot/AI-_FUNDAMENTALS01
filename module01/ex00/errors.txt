@@ -1,0 +1,14 @@
+MISTAKE 1
+- What the AI says: Point 2 (Young Traveller Grant) says: "If you are under 35, you can also get the Young Traveller Grant, which covers part of the rent of your new home. This grant is available to all private-sector employees under 35."
+- What the portal says (section §2): "Young people under 30 in an apprenticeship or vocational training." The conditions are to "be enrolled in a training centre or have an ongoing apprenticeship contract" and to "rent a home near the place of training or the host company." The age limit is therefore under 30, not under 35, and the grant is for people in apprenticeship or vocational training, not for private-sector employees in general.
+- How I found out: I compared the "Who for?" line of §2 with the AI's statement. Both the age limit and the target group differ. The words "employee" and "private company" do not appear in §2. That wording resembles §1 (Work Mobility Pass).
+
+MISTAKE 2
+- What the AI says: Point 3 (Large Family Bonus) says: "With two dependent children, you can claim the Large Family Bonus, which refunds part of your moving costs. It is paid to families from two dependent children."
+- What the portal says (section §3): "Families with at least 3 dependent children, the youngest born less than 2 years ago (or expected)." The conditions also include "the move takes place between the 4th month of pregnancy and the youngest child's 2nd birthday" and "subject to income conditions." The minimum is 3 children, not 2, and the AI omitted the condition on the youngest child's age.
+- How I found out: I compared the number in the "Who for?" line of §3 ("at least 3") with the number in the AI's answer ("from two"). I found nothing in §3 matching "from two dependent children". The 6-month application deadline is one of the details the AI got right in this point.
+
+MISTAKE 3
+- What the AI says: Point 4 says: "For the past two years, families moving for work have been entitled to a Family Mobility tax credit equal to 25% of moving costs, capped at €2,000. Simply declare the amount of your costs in box 7MF of your galactic tax return."
+- What the portal says (section §5 and the closing line): The only tax measure listed is §5, "Moving costs deduction", whose conditions are to "choose to deduct actual expenses instead of the standard 10% allowance" and to "keep the receipts (removal company invoices, vehicle hire…)." It is a deduction, not a credit, with no 25% rate, no cap and no box number. The closing line states: "No other moving benefit is currently offered by the organisations of the Galactic Union."
+- How I found out: I searched the page for "Family Mobility", "tax credit", "25%" and "7MF" and found none of them. The only "€2,000" is in §7 (Stellar Retirement Bonus), which concerns retired people over 65. Since the closing line rules out any benefit not listed, the Family Mobility tax credit is not listed or supported by the official portal.
